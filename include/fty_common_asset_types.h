@@ -176,6 +176,11 @@ namespace fty {
     static constexpr const char* SUB_MICROSOFT_FAILOVER_CLUSTER         = "microsoft.failover.cluster";
     static constexpr const char* SUB_MICROSOFT_FAILOVER_SERVER          = "microsoft.failover.server";
     static constexpr const char* SUB_MICROSOFT_FAILOVER_VM              = "microsoft.failover.vm";
+    static constexpr const char* SUB_SCALE_HYPERCORE_CONNECTOR          = "scale.hypercore.connector";
+    static constexpr const char* SUB_SCALE_HYPERCORE_CLUSTER            = "scale.hypercore.cluster";
+    static constexpr const char* SUB_SCALE_HYPERCORE_NODE               = "scale.hypercore.node";
+    static constexpr const char* SUB_SCALE_HYPERCORE_VM                 = "scale.hypercore.vm";
+
 } //namespace fty
 
 namespace persist {
@@ -271,6 +276,11 @@ namespace persist {
         MICROSOFT_FAILOVER_CLUSTER, // 90
         MICROSOFT_FAILOVER_SERVER, // 91
         MICROSOFT_FAILOVER_VM, // 92
+
+        SCALE_HYPERCORE_CONNECTOR, // 93
+        SCALE_HYPERCORE_CLUSTER, // 94
+        SCALE_HYPERCORE_NODE, // 95
+        SCALE_HYPERCORE_VM, // 96
 
         MAX_ASSET_SUBTYPE_ID
     };

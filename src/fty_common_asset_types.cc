@@ -164,6 +164,10 @@ const static std::map<uint16_t, std::string> subtype_names {
     { asset_subtype::MICROSOFT_FAILOVER_SERVER,     ::fty::SUB_MICROSOFT_FAILOVER_SERVER },
     { asset_subtype::MICROSOFT_FAILOVER_VM,         ::fty::SUB_MICROSOFT_FAILOVER_VM },
 
+    { asset_subtype::SCALE_HYPERCORE_CONNECTOR,  ::fty::SUB_SCALE_HYPERCORE_CONNECTOR },
+    { asset_subtype::SCALE_HYPERCORE_CLUSTER,    ::fty::SUB_SCALE_HYPERCORE_CLUSTER },
+    { asset_subtype::SCALE_HYPERCORE_NODE,       ::fty::SUB_SCALE_HYPERCORE_NODE },
+    { asset_subtype::SCALE_HYPERCORE_VM,         ::fty::SUB_SCALE_HYPERCORE_VM },
 };
 
 // Except "" for N_A, the names on the left are the ones from database
