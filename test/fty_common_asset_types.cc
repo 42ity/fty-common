@@ -47,6 +47,8 @@ TEST_CASE("Asset types")
         CHECK(persist::asset_subtype::DELL_VXRAIL_FAULT_DOMAIN == 88);
         CHECK(persist::asset_subtype::MICROSOFT_FAILOVER_CONNECTOR == 89);
         CHECK(persist::asset_subtype::MICROSOFT_FAILOVER_VM == 92);
+        CHECK(persist::asset_subtype::SCALE_HYPERCORE_CONNECTOR == 93);
+        CHECK(persist::asset_subtype::SCALE_HYPERCORE_VM == 96);
     }
 
     printf("test: type/typeid unknown\n");
@@ -133,7 +135,8 @@ TEST_CASE("Asset types")
             "dell.vxrail.vm",
             "proxmox.ve.connector", "proxmox.ve.cluster", "proxmox.ve.node", "proxmox.ve.vm",
             "dell.vxrail.fault.domain",
-            "microsoft.failover.connector", "microsoft.failover.cluster", "microsoft.failover.server", "microsoft.failover.vm"
+            "microsoft.failover.connector", "microsoft.failover.cluster", "microsoft.failover.server", "microsoft.failover.vm",
+            "scale.hypercore.connector", "scale.hypercore.cluster", "scale.hypercore.node", "scale.hypercore.vm",
         });
 
         bool success = true;
